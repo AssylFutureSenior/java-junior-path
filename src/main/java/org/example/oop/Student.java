@@ -1,6 +1,8 @@
 package org.example.oop;
 
 public class Student {
+    static int count = 0;
+    int id;
     String name;
     int age;
     double averageGrade;
@@ -9,6 +11,8 @@ public class Student {
         this.name = name;
         this.age = age;
         this.averageGrade = averageGrade;
+        count++;
+        id = count;
     }
 
     void introduce() {
